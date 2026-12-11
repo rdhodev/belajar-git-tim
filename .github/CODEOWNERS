@@ -1,0 +1,5 @@
+# Default: semua perubahan otomatis minta review ke Lead (@rdhodev)
+* @rdhodev
+
+# Khusus perubahan pada folder tests otomatis minta review ke @rdhohdyat
+/tests/ @rdhohdyat
