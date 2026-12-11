@@ -1,0 +1,13 @@
+{
+  "name": "tasks-rest-api",
+  "version": "1.0.0",
+  "description": "REST API sederhana Node.js untuk simulasi alur Git tim dan CI/CD",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
