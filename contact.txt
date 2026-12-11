@@ -1,0 +1,10 @@
+@"
+Title: Halaman Contact
+
+Form:
+- Name
+- Email
+- Message
+
+[Submit Button]
+"@ | Set-Content -Path contact.txt -Encoding utf8
